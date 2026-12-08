@@ -1,0 +1,13 @@
+/* First-screen access to the released app and beta signup. */
+.hero{height:auto;min-height:100svh;display:flex;align-items:flex-end}
+.hero .scene-copy{position:relative;left:auto;right:auto;bottom:auto;margin:0 var(--gutter);padding:160px 0 140px;width:calc(100% - 2 * var(--gutter))}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;max-width:660px}
+.hero-action{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;min-height:52px;padding:14px 20px;border:1px solid #ffffff99;background:#09090955;font-size:15px;line-height:1.4;transition:background .2s,border-color .2s}
+.hero-action:hover{background:#ffffff20;border-color:#fff}
+.hero-action-primary{background:#f4f1e9;color:#111;border-color:#f4f1e9}
+.hero-action-primary:hover{background:#fff}
+.hero-action:focus-visible{outline:2px solid #d6f59c;outline-offset:4px}
+@media(max-width:800px){.hero .scene-copy{margin:0 24px;width:calc(100% - 59px);padding:130px 0 120px}.hero-actions{flex-direction:column;align-items:stretch;max-width:360px;gap:10px;margin-top:24px}.hero-action{font-size:14px;padding:12px 16px;min-height:48px}.hero h1{font-size:clamp(56px,18vw,108px)}.hero .hero-eyebrow{margin-bottom:20px}}
+@media(max-width:375px){.hero .scene-copy{padding-top:120px}.hero h1{font-size:56px}.hero-action{font-size:13px;gap:10px}}
+
+.ui-arrow{display:block;width:16px;height:16px;flex:0 0 16px;vertical-align:middle}.header .download-link{min-height:44px}.hero-action .ui-arrow,.download-submit .ui-arrow{margin-left:auto}
