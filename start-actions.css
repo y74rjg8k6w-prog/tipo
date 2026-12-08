@@ -11,3 +11,5 @@
 @media(max-width:375px){.hero .scene-copy{padding-top:120px}.hero h1{font-size:56px}.hero-action{font-size:13px;gap:10px}}
 
 .ui-arrow{display:block;width:16px;height:16px;flex:0 0 16px;vertical-align:middle}.header .download-link{min-height:44px}.hero-action .ui-arrow,.download-submit .ui-arrow{margin-left:auto}
+
+.social-block{margin-top:40px}.social-block>p{font-size:14px;color:#bdbdbd}.social-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:8px}.social-links a{display:inline-flex;align-items:center;gap:16px;min-height:44px;font-size:16px;border-bottom:1px solid #ffffff35}.social-links a:hover{border-color:#fff}.social-links a:focus-visible{outline:2px solid #d6f59c;outline-offset:4px}
